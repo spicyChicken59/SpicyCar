@@ -1,13 +1,11 @@
-# SpicyCar — 2026-11-28
+# SpicyCar — 2026-11-29
 
 ## Today
 
-- ▼ $2,460 cut · BMW i7 M70 · now $107,995 · Mountain View, CA `WBY83EH01SCU70971`
-- ▼ $2,000 cut · BMW i7 M70 · now $84,060 · Santa Ana, CA `WBY83EH01RCP57799`
-- ▼ $938 cut · BMW i7 M70 · now $84,999 · Buford, GA `WBY83EH01RCP13933`
-- …and 77 more cuts today, 5 of them listed in the sections below
-- 3 new on the shopped models
-- 13 gone since the last fetch on the shopped models
+- ▼ $10,000 cut · Volkswagen ID.4 · now $46,175 · Green Bay, WI · drivable `1V2JSPE85TC000552`
+- ▼ $9,601 cut · Volkswagen ID.4 · now $45,014 · Eau Claire, WI · drivable `1V2WSPE89TC004321`
+- ▼ $6,739 cut · Hyundai Ioniq 9 · now $57,520 · Terre Haute, IN · drivable `7YAMTFS30TY006821`
+- …and 121 more cuts today on models the sections below do not cover
 
 ## Shopping: BMW i5
 
@@ -488,11 +486,13 @@ _The rear-drive i5, one half of the decision beside the i7 eDrive50._
 
 ## Shopping: BMW i7
 
+_Not fetched today — showing 2026-11-28._
+
 - Lowest asking **$44,999** (Tampa, FL) · + $1,031 shipping · = vs 2026-11-25
 - Lowest drivable **$51,499** (Northlake, IL) · no shipping
 - 177 on the market · 32 drivable · 53 price changes · 3 new · 13 gone
 
-**New today (3)** — first seen this run, best value first
+**New on 2026-11-28 (3)** — first seen on 2026-11-28, best value first
 
 - **$83,793** · 2024 · 19,802 mi · + $725 shipping · Kennesaw, GA · on market 8d, new to the tracker
   [listing](https://www.grandhyundaicanton.com/inventory/used-2024-bmw-i7-m70-awd-4d-sedan-wby83eh09rcp08866/) `WBY83EH09RCP08866`
@@ -534,7 +534,7 @@ _Worth the ship:_
   [listing](https://bmwofmiddleburgheights.com/certified/BMW/2026-BMW-i7-3f86c401ac185c30e41528d4dee55ccf.htm) `WBY43EJ02TCX48089`
 
 _177 vehicles across 3 trims · IL 17 · OH 9 · IN 5 · WI 1 · beyond 145_
-_typical car 29d on market (176 of 177 dated) — 24 under 100 mi at 191d, 137 at 100+ mi at 28d, 15 with no mileage · 71 of 122 ask less than when first seen, median $3,951 less · 4 cut and put back · 61% of 122 cut while tracked, median $1,093 of 190 cuts · 1 seen at two prices, not counted · listings ran at least ~23d (40 of 50 dated)_
+_typical car 29d on market (176 of 177 dated) — 24 under 100 mi at 191d, 137 at 100+ mi at 28d, 15 with no mileage · 71 of 122 ask less than when first seen, median $3,951 less · 4 cut and put back · 61% of 122 cut while tracked, median $1,093 of 190 cuts · 1 seen at two prices, not counted · listings ran at least ~23d (38 of 48 dated)_
 
 ### eDrive50 — 59 vehicles · lowest asking $44,999 (Tampa, FL)
 
@@ -771,7 +771,7 @@ _The other half of the decision, beside the i5 eDrive40._
   Maserati of Monmouth — [listing](http://details.vast.com/details/cars/ob-48ae10cec45c5264c0c05239af7ac2c3eda678223f9171ac63be6a3107cd3db63b027b96ef83ac88fd6ccb42933d4f3c6bf26f82a637df6dbf6160746a741de271b6b0d67ff1d98492400cce3059496a8060e1e7d27c0d14d6d3020a6c11d57247d6c7a74a25dd8bed5f378108ec1b32c9e973c561249d0ba30edea42efc25d3de5f4389b1cc2c773ae6b28b499c8f0c7b6ad524e9eb26f1797633f545ec82dae17dfe46c2bf13d50b6d06975724cf63/?pl=27&context=1e0d811633d20dd94c351375e543927eda3d8b1a)
   `WBY53EJ08RCP49261`
 
-### M70 — 36 vehicles tracked of 51 the API lists nationwide · lowest asking $71,398 (Fort Lauderdale, FL)
+### M70 — 36 vehicles · lowest asking $71,398 (Fort Lauderdale, FL)
 
 **Price changes**
 - $110,455 -> **$107,995** (Mountain View, CA) `WBY83EH01SCU70971`
@@ -866,25 +866,25 @@ _under 50,000 miles, no reported accidents, no rental or fleet history; ranked b
 
 _By asking price, with a shipping estimate per car, on a slower cadence: the 20 lowest asking in IL/OH/IN/WI/MI/IA/MO/KY and the 20 lowest asking nationwide per TRIM queried — a model with two trims on the watchlist is the union of two such queries, which is why these counts run past 20. Every car is on the dashboard._
 
-- **BMW iX** — 149 cars · 45 drivable · lowest asking $28,599 (Pacoima, CA) + $1,344 shipping · drivable from $32,640 (Glenview, IL) · median asking $47,412 _(every 3 days · as of 2026-11-26, 2 days ago)_
-- **BMW i4** — 139 cars · 26 drivable · lowest asking $22,021 (Pacoima, CA) + $1,344 shipping · drivable from $33,043 (Bedford, OH) · median asking $44,890 _(every 3 days · as of 2026-11-26, 2 days ago)_
-- **Hyundai Ioniq 9** — 70 cars · 20 drivable · lowest asking $39,097 (Miramar, FL) + $1,124 shipping · drivable from $44,889 (Highland Park, IL) · median asking $54,315 _(every 3 days · as of 2026-11-26, 2 days ago)_
-- **Kia EV9** — 57 cars · 20 drivable · lowest asking $23,500 (Schenectady, NY) + $828 shipping · drivable from $28,999 (Skokie, IL) · median asking $35,590 _(every 3 days · as of 2026-11-27, 1 day ago)_
-- **Audi A6 e-tron** — 61 cars · 7 drivable · lowest asking $38,990 (Newark, DE) + $787 shipping · drivable from $48,403 (Naperville, IL) · median asking $77,225 _(every 3 days)_
-- **Lucid Air** — 124 cars · 24 drivable · lowest asking $30,970 (Norco, CA) + $1,327 shipping · drivable from $33,357 (East Dundee, IL) · median asking $39,022 _(every 3 days · as of 2026-11-26, 2 days ago)_
-- **Chevrolet Equinox EV** — 32 cars · 14 drivable · lowest asking $18,515 (Wayne, MI) + $350 shipping · drivable from $19,931 (Akron, OH) · median asking $24,689 _(every 3 days)_
-- **Ford Mustang Mach-E** — 41 cars · 6 drivable · lowest asking $21,765 (Palatine, IL) · drivable from $21,765 (Palatine, IL) · median asking $31,990 _(every 3 days · as of 2026-11-27, 1 day ago)_
-- **Nissan Ariya** — 74 cars · 34 drivable · lowest asking $13,500 (Marietta, GA) + $725 shipping · drivable from $19,208 (Des Plaines, IL) · median asking $22,760 _(every 3 days)_
-- **Mercedes-Benz EQB** — 64 cars · 9 drivable · lowest asking $21,995 (Brooklyn, NY) + $849 shipping · drivable from $26,990 (Westfield, IN) · median asking $30,151 _(every 3 days · as of 2026-11-27, 1 day ago)_
-- **Porsche Taycan** — 94 cars · 31 drivable · lowest asking $53,000 (Marietta, GA) + $725 shipping · drivable from $53,700 (Fishers, IN) · median asking $95,644 _(every 3 days)_
-- **Volkswagen ID.4** — 76 cars · 28 drivable · lowest asking $18,497 (Chesterfield, MO) + $389 shipping · drivable from $18,831 (West Chester, OH) · median asking $32,893 _(every 3 days · as of 2026-11-26, 2 days ago)_
-- **Cadillac Lyriq** — 59 cars · 21 drivable · lowest asking $33,985 (Daly City, CA) + $1,380 shipping · drivable from $33,990 (Columbus, OH) · median asking $41,684 _(every 3 days · as of 2026-11-27, 1 day ago)_
-- **Dodge Charger Daytona** — 51 cars · 14 drivable · lowest asking $21,774 (Inglewood, CA) + $1,344 shipping · drivable from $27,730 (Springfield, IL) · median asking $33,990 _(every 3 days · as of 2026-11-26, 2 days ago)_
-- **Rivian R1S** — 74 cars · 31 drivable · lowest asking $49,045 (South Salt Lake, UT) + $1,164 shipping · drivable from $58,372 (Burbank, IL) · median asking $64,331 _(every 3 days · as of 2026-11-27, 1 day ago)_
-- **Toyota bZ4X** — 59 cars · 24 drivable · lowest asking $20,398 (Columbus, OH) · drivable from $20,398 (Columbus, OH) · median asking $41,035 _(every 3 days)_
-- **Honda Prologue** — 86 cars · 45 drivable · lowest asking $18,000 (Seattle, WA) + $1,336 shipping · drivable from $19,281 (Fort Wayne, IN) · median asking $25,995 _(every 3 days)_
-- **Acura ZDX** — 55 cars · 16 drivable · lowest asking $25,220 (Alvin, TX) + $1,004 shipping · drivable from $26,412 (Aurora, IL) · median asking $30,972 _(every 3 days · as of 2026-11-27, 1 day ago)_
-- **Lexus RZ** — 51 cars · 13 drivable · lowest asking $22,499 (Wake Forest, NC) + $787 shipping · drivable from $29,999 (Bloomington, IN) · median asking $34,990 _(every 3 days)_
+- **BMW iX** — 148 cars · 46 drivable · lowest asking $28,588 (Hempstead, NY) + $849 shipping · drivable from $32,640 (Glenview, IL) · median asking $48,639 _(every 3 days)_
+- **BMW i4** — 139 cars · 26 drivable · lowest asking $22,021 (Pacoima, CA) + $1,344 shipping · drivable from $33,043 (Bedford, OH) · median asking $44,849 _(every 3 days)_
+- **Hyundai Ioniq 9** — 77 cars · 19 drivable · lowest asking $38,597 (Miramar, FL) + $1,124 shipping · drivable from $44,889 (Highland Park, IL) · median asking $58,909 _(every 3 days)_
+- **Kia EV9** — 57 cars · 20 drivable · lowest asking $23,500 (Schenectady, NY) + $828 shipping · drivable from $28,999 (Skokie, IL) · median asking $35,590 _(every 3 days · as of 2026-11-27, 2 days ago)_
+- **Audi A6 e-tron** — 61 cars · 7 drivable · lowest asking $38,990 (Newark, DE) + $787 shipping · drivable from $48,403 (Naperville, IL) · median asking $77,225 _(every 3 days · as of 2026-11-28, 1 day ago)_
+- **Lucid Air** — 123 cars · 24 drivable · lowest asking $30,470 (Norco, CA) + $1,327 shipping · drivable from $34,373 (Aurora, IL) · median asking $39,122 _(every 3 days)_
+- **Chevrolet Equinox EV** — 32 cars · 14 drivable · lowest asking $18,515 (Wayne, MI) + $350 shipping · drivable from $19,931 (Akron, OH) · median asking $24,689 _(every 3 days · as of 2026-11-28, 1 day ago)_
+- **Ford Mustang Mach-E** — 41 cars · 6 drivable · lowest asking $21,765 (Palatine, IL) · drivable from $21,765 (Palatine, IL) · median asking $31,990 _(every 3 days · as of 2026-11-27, 2 days ago)_
+- **Nissan Ariya** — 74 cars · 34 drivable · lowest asking $13,500 (Marietta, GA) + $725 shipping · drivable from $19,208 (Des Plaines, IL) · median asking $22,760 _(every 3 days · as of 2026-11-28, 1 day ago)_
+- **Mercedes-Benz EQB** — 64 cars · 9 drivable · lowest asking $21,995 (Brooklyn, NY) + $849 shipping · drivable from $26,990 (Westfield, IN) · median asking $30,151 _(every 3 days · as of 2026-11-27, 2 days ago)_
+- **Porsche Taycan** — 55 cars · 16 drivable · lowest asking $53,000 (Marietta, GA) + $725 shipping · drivable from $53,961 (Indianapolis, IN) · median asking $80,857 _(every 3 days)_
+- **Volkswagen ID.4** — 79 cars · 22 drivable · lowest asking $18,497 (Chesterfield, MO) + $389 shipping · drivable from $18,546 (Downers Grove, IL) · median asking $33,275 _(every 3 days)_
+- **Cadillac Lyriq** — 59 cars · 21 drivable · lowest asking $33,985 (Daly City, CA) + $1,380 shipping · drivable from $33,990 (Columbus, OH) · median asking $41,684 _(every 3 days · as of 2026-11-27, 2 days ago)_
+- **Dodge Charger Daytona** — 31 cars · 5 drivable · lowest asking $26,494 (Cleveland, GA) + $704 shipping · drivable from $32,590 (Indianapolis, IN) · median asking $34,998 _(every 3 days)_
+- **Rivian R1S** — 74 cars · 31 drivable · lowest asking $49,045 (South Salt Lake, UT) + $1,164 shipping · drivable from $58,372 (Burbank, IL) · median asking $64,331 _(every 3 days · as of 2026-11-27, 2 days ago)_
+- **Toyota bZ4X** — 59 cars · 24 drivable · lowest asking $20,398 (Columbus, OH) · drivable from $20,398 (Columbus, OH) · median asking $41,035 _(every 3 days · as of 2026-11-28, 1 day ago)_
+- **Honda Prologue** — 86 cars · 45 drivable · lowest asking $18,000 (Seattle, WA) + $1,336 shipping · drivable from $19,281 (Fort Wayne, IN) · median asking $25,995 _(every 3 days · as of 2026-11-28, 1 day ago)_
+- **Acura ZDX** — 55 cars · 16 drivable · lowest asking $25,220 (Alvin, TX) + $1,004 shipping · drivable from $26,412 (Aurora, IL) · median asking $30,972 _(every 3 days · as of 2026-11-27, 2 days ago)_
+- **Lexus RZ** — 51 cars · 13 drivable · lowest asking $22,499 (Wake Forest, NC) + $787 shipping · drivable from $29,999 (Bloomington, IN) · median asking $34,990 _(every 3 days · as of 2026-11-28, 1 day ago)_
 
 ---
-_17733 vehicle histories across 97 days · 32 API calls today._
+_17866 vehicle histories across 98 days · 32 API calls today._
