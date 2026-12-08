@@ -1446,5 +1446,19 @@
   "silent_targets": [],
   "targets_due": 8,
   "unrun": 0
+ },
+ "2026-12-08": {
+  "actual": 33,
+  "banked": 0,
+  "empty_targets": [],
+  "exhausted": 4,
+  "failed": 0,
+  "filtered_targets": [],
+  "off_plan": {},
+  "planned": 33,
+  "runs": 1,
+  "silent_targets": [],
+  "targets_due": 8,
+  "unrun": 0
  }
 }

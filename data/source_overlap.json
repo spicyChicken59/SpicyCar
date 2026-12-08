@@ -4752,5 +4752,55 @@
    0,
    11
   ]
+ },
+ "2026-12-08": {
+  "bmw-i4-edrive40": [
+   11,
+   40,
+   1,
+   10
+  ],
+  "bmw-ix-m": [
+   8,
+   33,
+   3,
+   5
+  ],
+  "chevrolet-equinox-ev": [
+   13,
+   20,
+   0,
+   13
+  ],
+  "dodge-charger-daytona": [
+   9,
+   30,
+   5,
+   4
+  ],
+  "hyundai-ioniq9": [
+   20,
+   40,
+   1,
+   19
+  ],
+  "lucid-air-pure": [
+   5,
+   37,
+   4,
+   1
+  ],
+  "porsche-taycan": [
+   20,
+   37,
+   2,
+   18
+  ],
+  "volkswagen-id4": [
+   20,
+   20,
+   1,
+   19
+  ]
  }
 }
