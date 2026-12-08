@@ -848,4 +848,4 @@ _By asking price, with a shipping estimate per car, on a slower cadence: the 20 
 - **Lexus RZ** — 88 cars · 28 drivable · lowest asking $22,999 (Raleigh, NC) + $787 shipping · drivable from $30,148 (Bloomington, IN) · median asking $37,696 _(as of 2026-12-04, 4 days ago · past its 3-day cadence)_
 
 ---
-_19090 vehicle histories across 105 days · 33 API calls today._
+_19090 vehicle histories across 105 days · outputs rebuilt from the snapshot on disk — no calls made._
