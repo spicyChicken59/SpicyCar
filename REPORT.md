@@ -788,7 +788,7 @@ _The other half of the decision, beside the i5 eDrive40._
   Gas Charged Motors — [listing](https://www.autolist.com/bmw-i7#vin=WBY53EJ08RCP84110)
   `WBY53EJ08RCP84110`
 
-### M70 — 41 vehicles tracked of 54 the API lists nationwide · lowest asking $69,398 (Fort Lauderdale, FL)
+### M70 — 41 vehicles · lowest asking $69,398 (Fort Lauderdale, FL)
 
 **Price changes**
 - $166,363 -> **$184,759** (Bel Air, MD) `WBY83EH06TCX89008`
@@ -919,4 +919,4 @@ _By asking price, with a shipping estimate per car, on a slower cadence: the 20 
 - **Lexus RZ** — 75 cars · 11 drivable · lowest asking $22,999 (Raleigh, NC) + $787 shipping · drivable from $29,372 (Palos Hills, IL) · median asking $39,299 _(every 3 days)_
 
 ---
-_20546 vehicle histories across 112 days · 34 API calls today._
+_20546 vehicle histories across 112 days · outputs rebuilt from the snapshot on disk — no calls made._
