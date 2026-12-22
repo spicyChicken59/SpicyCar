@@ -1,21 +1,23 @@
-# SpicyCar — 2026-12-21
+# SpicyCar — 2026-12-22
 
 ## Today
 
-- ▼ $5,612 cut · BMW i5 eDrive40 · now $33,500 · Barrington, IL · drivable `WBY33FK04RCP74122`
-- ▼ $980 cut · BMW i5 eDrive40 · now $40,398 · Cincinnati, OH · drivable `WBY33FK06RCR89422`
-- ▼ $565 cut · BMW i5 eDrive40 · now $41,400 · Aurora, IL · drivable `WBY33FK05RCR02383`
-- …and 109 more cuts today, 15 of them listed in the sections below
-- 29 new on the shopped models (4 listed 14+ days before the tracker saw them — reach, not arrival) · best 12% under typical for a 2024 BMW i5 eDrive40 ($45,269, Arlington, TX · 3,555 mi, from 38 such cars)
-- 13 gone since the last fetch on the shopped models
+- ▼ $1,037,499 cut · BMW i7 eDrive50 · now $92,451 · Evansville, IN · drivable `WBY43EJ09RCS02754`
+- ▼ $1,000 cut · BMW i7 eDrive50 · now $57,495 · Akron, OH · drivable `WBY43EJ01RCP11060`
+- ▼ $7,993 cut · BMW i7 eDrive50 · now $51,222 · Plano, TX `WBY43EJ06RCP98731`
+- …and 90 more cuts today, 18 of them listed in the sections below
+- 17 new on the shopped models (4 listed 14+ days before the tracker saw them — reach, not arrival) · best 31% under typical for a 2026 BMW i7 eDrive50 ($79,450, Glendale, CA · 11,877 mi, from 15 such cars)
+- 17 gone since the last fetch on the shopped models
 
 ## Shopping: BMW i5
+
+_Not fetched today — showing 2026-12-21._
 
 - Lowest asking **$33,500** (Barrington, IL) · ▼ $290 vs 2026-12-18
 - Lowest drivable **$33,500** (Barrington, IL) · no shipping
 - 207 on the market · 54 drivable · 79 price changes (2 more moved, seen at two prices, not counted) · 29 new · 13 gone
 
-**New today (29)** — first seen this run, 4 of them listed 14+ days before the tracker saw them — reach, not arrival; best value first
+**New on 2026-12-21 (29)** — first seen on 2026-12-21, 4 of them listed 14+ days before the tracker saw them — reach, not arrival; best value first
 
 - **$68,995** · 2027 · 3,504 mi · + $1,097 shipping · West Palm Beach, FL · listed 2d ago
   [listing](https://www.braman.com/inventory/certified-used-2027-bmw-i5-edrive40-rwd-4d-sedan-wby63hg03vcy40901/) `WBY63HG03VCY40901`
@@ -74,9 +76,9 @@ _Worth the ship:_
   [listing](https://www.bridgewaterkia.com/inventory/used-2024-bmw-i5-edrive40-rwd-4dr-car-wby33fk01rcr14238/) `WBY33FK01RCR14238`
 
 _207 vehicles across 3 trims · IL 32 · OH 16 · IN 4 · WI 2 · beyond 153_
-_typical car 33d on market (207 of 207 dated) — 29 under 100 mi at 82d, 157 at 100+ mi at 34d, 21 with no mileage · 77 of 143 ask less than when first seen, median $2,400 less · 7 cut and put back · 59% of 143 cut while tracked, median $881 of 282 cuts · 3 seen at two prices, not counted · listings ran at least ~31d (89 of 94 dated)_
+_typical car 33d on market (207 of 207 dated) — 29 under 100 mi at 82d, 157 at 100+ mi at 34d, 21 with no mileage · 77 of 143 ask less than when first seen, median $2,400 less · 7 cut and put back · 59% of 143 cut while tracked, median $881 of 282 cuts · 3 seen at two prices, not counted · listings ran at least ~31d (86 of 91 dated)_
 
-### eDrive40 — 69 vehicles tracked of 464 the API lists nationwide · lowest asking $33,500 (Barrington, IL)
+### eDrive40 — 69 vehicles · lowest asking $33,500 (Barrington, IL)
 
 _The rear-drive i5, one half of the decision beside the i7 eDrive50._
 
@@ -488,38 +490,32 @@ _The rear-drive i5, one half of the decision beside the i7 eDrive50._
 
 ## Shopping: BMW i7
 
-_Not fetched today — showing 2026-12-19._
-
-- Lowest asking **$44,048** (Tampa, FL) · + $1,031 shipping · = vs 2026-12-16
+- Lowest asking **$43,597** (Tampa, FL) · + $1,031 shipping · ▼ $451 vs 2026-12-19
 - Lowest drivable **$51,499** (Northlake, IL) · no shipping
-- 180 on the market · 40 drivable · 78 price changes (2 more moved, seen at two prices, not counted) · 36 new · 11 gone
+- 184 on the market · 39 drivable · 76 price changes (2 more moved, seen at two prices, not counted) · 17 new · 17 gone
 
-**New on 2026-12-19 (36)** — first seen on 2026-12-19, 6 of them listed 14+ days before the tracker saw them — reach, not arrival; best value first
+**New today (17)** — first seen this run, 4 of them listed 14+ days before the tracker saw them — reach, not arrival; best value first
 
-- **$52,000** · 2024 · 33,537 mi · + $725 shipping · Marietta, GA · on market 31d, new to the tracker — reach, not arrival
-  _14% under typical for a 2024 BMW i7 xDrive60 ($9,409 less, from 46 such cars)_
-  [listing](#-50858113201408217) `WBY53EJ09RCP93706`
-- **$53,164** · 2024 · 30,982 mi · + $746 shipping · Union City, GA · listed 0d ago
-  _14% under typical for a 2024 BMW i7 xDrive60 ($8,991 less, from 46 such cars)_
-  [listing](https://www.genesismacon.com/inventory/used-2024-bmw-i7-xdrive60-awd-4d-sedan-wby53ej00rcp57810/) `WBY53EJ00RCP57810`
-- **$54,000** · 2024 · 31,196 mi · + $828 shipping · Paterson, NJ · listed 4d ago
-  _12% under typical for a 2024 BMW i7 xDrive60 ($8,009 less, from 46 such cars)_
-  [listing](https://www.cairomotorsports.com/inventory/BMW/I7/N94870/) `WBY53EJ02RCN94870`
-- **$53,808** · 2024 · 44,980 mi · drivable · no shipping · Des Plaines, IL · on market 8d, new to the tracker
-  _7% under typical for a 2024 BMW i7 xDrive60 ($4,894 less, from 46 such cars)_
-  [listing](https://www.volumecars.com/inventory/used-2024-bmw-i7-xdrive60-wby53ej02rcp63267-in-des-plaines-countryside-il) `WBY53EJ02RCP63267`
-- **$55,999** · 2024 · 36,140 mi · + $1,344 shipping · Los Angeles, CA · listed 3d ago
-  _6% under typical for a 2024 BMW i7 xDrive60 ($4,011 less, from 46 such cars)_
-  [listing](https://momentumcars.com/certified/BMW/2024-BMW-i7-8496142dac185c62c236696f02f3fd4c.htm) `WBY53EJ03RCP60670`
-- **$54,999** · 2024 · 41,901 mi · + $1,336 shipping · Monrovia, CA · on market 12d, new to the tracker
-  _5% under typical for a 2024 BMW i7 xDrive60 ($3,290 less, from 46 such cars)_
-  [listing](https://momentumcars.com/certified/BMW/2024-BMW-i7-5dbf5773ac182fbc72d634633acf9b57.htm) `WBY53EJ01RCP88709`
-- **$59,590** · 2024 · 31,078 mi · drivable · no shipping · Indianapolis, IN · listed 1d ago
-  _5% under typical for a 2024 BMW i7 xDrive60 ($3,282 less, from 46 such cars)_
-  [listing](https://www.carvana.com/vehicle/5006575) `WBY53EJ09RCP17659`
-- **$59,995** · 2024 · 28,580 mi · + $849 shipping · Little Silver, NJ · on market 57d, new to the tracker — reach, not arrival
-  [listing](https://mercedesoflittlesilver.com/electric-used/BMW/2024-BMW-i7-little-silver-nj.htm-a82895e5ac185c3a4b66caaaf0f25618.htm) `WBY53EJ04RCP88610`
-- …and 28 more on the dashboard
+- **$79,450** · 2026 · 11,877 mi · + $1,344 shipping · Glendale, CA · listed 7d ago
+  _31% under typical for a 2026 BMW i7 eDrive50 ($34,624 less, from 15 such cars)_
+  [listing](https://www.pacificbmw.com/inventory/used-2026-bmw-i7-edrive50-rwd-4d-sedan-wby43ej07tcw48053/) `WBY43EJ07TCW48053`
+- **$61,998** · 2025 · 15,351 mi · + $1,336 shipping · Buena Park, CA · listed 0d ago
+  [listing](https://www.carmax.com/car/29329493) `WBY43EJ00SCU60456`
+- **$90,219** · 2026 · 9,273 mi · + $1,004 shipping · Katy, TX · listed 7d ago
+  _22% under typical for a 2026 BMW i7 eDrive50 ($24,976 less, from 15 such cars)_
+  [listing](https://momentumcars.com/used/BMW/2026-BMW-i7-fb5ac96cac1824b54f988717be945480.htm) `WBY43EJ04TCX14123`
+- **$62,072** · 2025 · 21,104 mi · + $1,238 shipping · Gilbert, AZ · on market 8d, new to the tracker
+  [listing](https://www.billlukeautos.com/inventory/certified-used-2025-bmw-i7-edrive50-rwd-4d-sedan-wby43ej01scu05370/) `WBY43EJ01SCU05370`
+- **$89,999** · 2026 · 22,367 mi · + $1,336 shipping · Costa Mesa, CA · on market 10d, new to the tracker
+  [listing](http://details.vast.com/details/cars/ob-48ae10cec45c5264c0c05239af7ac2c3eda678223f9171ac63be6a3107cd3db63b027b96ef83ac88fd6ccb42933d4f3c6bf26f82a637df6dbf6160746a741de21a5f7e102df12ecd8d4b2b58b92feb7ebec4cb88b46b56f074ff1ef1df04ebabcac06d56deb9e860295f750d96f6d105ebe376e6b8d9456e387fcda8adb8ca08fb7f16011f22412ebedeee38685f0721f74c31246e538ff42db94d2ceb09e6950fb15e40f90d9a2a0fa486f173a58cc4/?pl=3&context=1e0d811633d20dd94c351375e543927eda3d8b1a) `WBY43EJ0XTCW33420`
+- **$46,748** · 2024 · 47,882 mi · + $1,344 shipping · Inglewood, CA · on market 11d, new to the tracker
+  _5% under typical for a 2024 BMW i7 eDrive50 ($3,277 less, from 24 such cars)_
+  [listing](https://www.carluxlax.com/vehicle-details/2024-bmw-i7-edrive50-sedan-3377894fe8934a27a334f8054879fa3d) `WBY43EJ05RCP95724`
+- **$50,219** · 2024 · 42,205 mi · + $1,004 shipping · Houston, TX · listed 3d ago
+  [listing](https://momentummini.com/used/BMW/2024-BMW-i7-9b55e708ac1802f7ef272f27afe239f1.htm) `WBY43EJ08RCP88525`
+- **$57,990** · 2024 · 18,101 mi · + $746 shipping · Charlotte, NC · listed 0d ago
+  [listing](https://www.carvana.com/vehicle/5017408) `WBY43EJ02RCR16046`
+- …and 9 more on the dashboard
 
 **Spicy picks** — under 50,000 miles, no reported accidents, no rental or fleet history; ranked by how far under the typical price for its model — its own trim and model year when there are enough of them — a car sits, allowing $0.30 a mile. A car is under typical only when its value sits below the 95% interval of its cohort's median: 6 cars make a cohort, and nine are the fewest that can put a car outside it
 
@@ -540,106 +536,109 @@ _Drivable (IL/OH/IN/WI):_
 
 _Worth the ship:_
 
+- **$79,450** · BMW i7 · 2026 · 11,877 mi · + $1,344 shipping · Glendale, CA
+  _spicy pick: 31% under typical for a 2026 BMW i7 eDrive50 ($34,624 less, from 15 such cars)_ · _no accidents_
+  [listing](https://www.pacificbmw.com/inventory/used-2026-bmw-i7-edrive50-rwd-4d-sedan-wby43ej07tcw48053/) `WBY43EJ07TCW48053`
+- **$90,219** · BMW i7 · 2026 · 9,273 mi · + $1,004 shipping · Katy, TX
+  _spicy pick: 22% under typical for a 2026 BMW i7 eDrive50 ($24,976 less, from 15 such cars)_ · _1-owner · no accidents_
+  [listing](https://momentumcars.com/used/BMW/2026-BMW-i7-fb5ac96cac1824b54f988717be945480.htm) `WBY43EJ04TCX14123`
+- **$91,550** · BMW i7 · 2026 · 6,103 mi · + $725 shipping · Rockville, MD
+  _spicy pick: 22% under typical for a 2026 BMW i7 eDrive50 ($24,875 less, from 15 such cars)_ · _1-owner · no accidents_
+  [listing](https://www.autonation.com/cars/wby43ej07tcv75265/bmw-i7-2026) `WBY43EJ07TCV75265`
 - **$49,000** · BMW i7 · 2024 · 31,996 mi · + $725 shipping · Marietta, GA
   _spicy pick: 19% under typical for a 2024 BMW i7 xDrive60 ($12,872 less, from 46 such cars)_
   [listing](https://www.autolist.com/bmw-i7#vin=WBY53EJ06RCP69573) `WBY53EJ06RCP69573`
-- **$48,000** · BMW i7 · 2024 · 25,145 mi · + $725 shipping · Marietta, GA
-  _spicy pick: 17% under typical for a 2024 BMW i7 eDrive50 ($10,662 less, from 28 such cars)_
-  [listing](#1736525617952252854) `WBY43EJ09RCP97864`
-- **$49,972** · BMW i7 · 2024 · 24,616 mi · + $911 shipping · Plano, TX
-  _spicy pick: 14% under typical for a 2024 BMW i7 eDrive50 ($8,663 less, from 28 such cars)_ · _1-owner · no accidents · ex-lease_
-  [listing](https://www.autolist.com/bmw-i7#vin=WBY43EJ01RCP07011) `WBY43EJ01RCP07011`
-- **$52,000** · BMW i7 · 2024 · 33,537 mi · + $725 shipping · Marietta, GA
-  _spicy pick: 14% under typical for a 2024 BMW i7 xDrive60 ($9,409 less, from 46 such cars)_
-  [listing](#-50858113201408217) `WBY53EJ09RCP93706`
 
-_180 vehicles across 3 trims · IL 20 · OH 10 · IN 7 · WI 3 · beyond 140_
-_typical car 38d on market (180 of 180 dated) — 14 under 100 mi at 237d, 157 at 100+ mi at 35d, 9 with no mileage · 84 of 121 ask less than when first seen, median $3,488 less · 4 cut and put back · 73% of 121 cut while tracked, median $1,027 of 246 cuts · 2 seen at two prices, not counted · listings ran at least ~30d (42 of 46 dated)_
+_184 vehicles across 3 trims · IL 19 · OH 10 · IN 7 · WI 3 · beyond 145_
+_typical car 39d on market (184 of 184 dated) — 17 under 100 mi at 217d, 153 at 100+ mi at 32d, 14 with no mileage · 82 of 126 ask less than when first seen, median $3,536 less · 6 cut and put back · 70% of 126 cut while tracked, median $1,026 of 247 cuts · 2 seen at two prices, not counted · listings ran at least ~30d (47 of 51 dated)_
 
-### eDrive50 — 56 vehicles · lowest asking $44,048 (Tampa, FL)
+### eDrive50 — 60 vehicles tracked of 158 the API lists nationwide · lowest asking $43,597 (Tampa, FL)
 
 _The other half of the decision, beside the i5 eDrive40._
 
 **Price changes**
-- $94,451 -> **$1,129,950** (Evansville, IN) `WBY43EJ09RCS02754`
-- $120,284 -> **$112,135** (Lincoln, NE) `WBY43EJ06TCX73450`
-- $113,126 -> **$105,000** (Houston, TX) `WBY43EJ03SCV02019`
-- $57,327 -> **$49,660** (Spokane, WA) `WBY43EJ01RCP06764`
-- $50,060 -> **$45,060** (Santa Ana, CA) `WBY43EJ04RCP85279`
-- $53,120 -> **$49,597** (Duluth, GA) `WBY43EJ04RCR48660`
-- $53,012 -> **$49,972** (Plano, TX) `WBY43EJ05RCR23265`
-- $109,095 -> **$107,005** (Lakeland, FL) `WBY43EJ07TCX36536`
-- $56,498 -> **$58,563** (Sterling, VA) `WBY43EJ03RCP81952`
-- $51,268 -> **$49,634** (Phoenix, AZ) `WBY43EJ08RCP01089`
-- $51,869 -> **$50,265** (McKinney, TX) `WBY43EJ03RCN99359`
-- $52,387 -> **$50,987** (Alpharetta, GA) `WBY43EJ07RCP86829`
-- $59,994 -> **$58,664** (Schaumburg, IL) `WBY43EJ08RCP93630`
-- $61,813 -> **$60,556** (McKinney, TX) `WBY43EJ03RCR00082`
-- $52,899 -> **$51,898** (Fort Lauderdale, FL) `WBY43EJ06RCP58777`
-- $49,434 -> **$48,455** (Mountain View, CA) `WBY43EJ01RCP90746`
-- $105,264 -> **$104,365** (Newport News, VA) `WBY43EJ05TCX40486`
-- $48,500 -> **$48,000** (Marietta, GA) `WBY43EJ09RCP97864`
-- $58,995 -> **$58,495** (Akron, OH) `WBY43EJ01RCP11060`
-- $44,499 -> **$44,048** (Tampa, FL) `WBY43EJ02RCR01899`
-- $51,543 -> **$51,289** (Ocean, NJ) `WBY43EJ0XRCP36894`
-- $113,750 -> **$113,525** (Wichita Falls, TX) `WBY43EJ02SCU69644`
-- $105,441 -> **$105,271** (Los Angeles, CA) `WBY43EJ05TCY37851`
-- $55,744 -> **$55,886** (Roswell, GA) `WBY43EJ06RCP74669`
-- $59,978 -> **$60,100** (Murrieta, CA) `WBY43EJ0XRCR51532`
-- $68,687 -> **$68,787** (Bowling Green, KY) `WBY43EJ07RCR11876`
+- $1,129,950 -> **$92,451** (Evansville, IN) `WBY43EJ09RCS02754`
+- $106,751 -> **$118,392** (Los Angeles, CA) `WBY43EJ0XTCY32693`
+- $59,215 -> **$51,222** (Plano, TX) `WBY43EJ06RCP98731`
+- $64,302 -> **$69,223** (Houston, TX) `WBY43EJ09SCT88124`
+- $49,660 -> **$45,949** (Spokane, WA) `WBY43EJ01RCP06764`
+- $52,839 -> **$49,972** (Plano, TX) `WBY43EJ04RCR73154`
+- $49,597 -> **$47,596** (Duluth, GA) `WBY43EJ04RCR48660`
+- $93,294 -> **$91,550** (Rockville, MD) `WBY43EJ07TCV75265`
+- $48,455 -> **$47,033** (Mountain View, CA) `WBY43EJ01RCP90746`
+- $52,698 -> **$51,288** (Fort Lauderdale, FL) `WBY43EJ08RCP00900`
+- $132,538 -> **$131,240** (Fort Myers, FL) `WBY43EJ02TCY14902`
+- $51,987 -> **$50,787** (Alpharetta, GA) `WBY43EJ06RCP90872`
+- $51,289 -> **$50,121** (Ocean, NJ) `WBY43EJ0XRCP36894`
+- $123,600 -> **$122,578** (Glendale, CA) `WBY43EJ07TCX68645`
+- $51,898 -> **$50,898** (Fort Lauderdale, FL) `WBY43EJ06RCP58777`
+- $58,495 -> **$57,495** (Akron, OH) `WBY43EJ01RCP11060`
+- $58,664 -> **$59,425** (Schaumburg, IL) `WBY43EJ08RCP93630`
+- $117,985 -> **$117,300** (Myrtle Beach, SC) `WBY43EJ02TCX42860`
+- $119,369 -> **$118,780** (Phoenix, AZ) `WBY43EJ0XTCW14544`
+- $55,653 -> **$55,088** (Roswell, GA) `WBY43EJ0XRCP32361`
+- $51,160 -> **$50,660** (Palm Springs, CA) `WBY43EJ05RCS45987`
+- $44,048 -> **$43,597** (Tampa, FL) `WBY43EJ02RCR01899`
+- $68,787 -> **$68,587** (Bowling Green, KY) `WBY43EJ07RCR11876`
+- $55,886 -> **$55,798** (Roswell, GA) `WBY43EJ06RCP74669`
 
-**Illinois (4)**
+**Gone since 2026-12-13**
+- $45,060 · 2024 · Santa Ana, CA · seen 8 of 8 fetches `WBY43EJ04RCP85279`
+- $49,634 · 2024 · Phoenix, AZ · seen 4 of 5 fetches `WBY43EJ08RCP01089`
+- $49,972 · 2024 · Plano, TX · seen 17 of 20 fetches `WBY43EJ05RCR23265`
+- $50,169 · 2024 · Los Angeles, CA · seen once `WBY43EJ08RCP90923`
+- $50,265 · 2024 · McKinney, TX · seen 4 of 4 fetches `WBY43EJ03RCN99359`
+- $60,401 · 2024 · Schaumburg, IL · seen once `WBY43EJ08RCR10526`
+
+**Illinois (3)**
 - **$51,499** · 25,749 mi · no shipping · 2024 · Northlake, IL · ~25 mi from Chicago
-  _down 2x (-$2,190) · on market 52d · 1-owner · 2 accidents · ex-lease_
+  _down 2x (-$2,190) · on market 61d · 1-owner · 2 accidents · ex-lease_
   KNB Motors — [listing](https://www.autolist.com/bmw-i7#vin=WBY43EJ0XRCR11970)
   `WBY43EJ0XRCR11970`
 - **$51,590** · 47,674 mi · no shipping · 2024 · Chicago, IL · ~25 mi from Chicago
-  _down 2x (-$9,310) · on market 65d_
+  _down 2x (-$9,310) · on market 74d_
   Carvana — [listing](https://www.carvana.com/vehicle/4810253)
   `WBY43EJ02RCR28438`
-- **$58,664** · 21,200 mi · no shipping · 2024 · Schaumburg, IL · ~25 mi from Chicago
-  _down 2x (-$2,236) · 2 owners · no accidents · ex-lease_
-  Patrick BMW — [listing](https://www.patrickmini.com/inventory/used-2024-bmw-i7-edrive50-rwd-4d-sedan-wby43ej08rcp93630/)
+- **$59,425** · 21,200 mi · no shipping · 2024 · Schaumburg, IL · ~25 mi from Chicago
+  _down 2x (-$1,475) · 2 owners · no accidents · ex-lease_
+  Patrick BMW — [listing](https://patrickbmw.com/electric-used/BMW/2024-BMW-i7-Schaumburg-IL-0a7bd872ac1840f8c4e1df9fce061569.htm)
   `WBY43EJ08RCP93630`
-- **$60,401** · 23,286 mi · no shipping · 2024 · Schaumburg, IL · ~25 mi from Chicago
-  _1-owner · no accidents_
-  Patrick BMW and MINI — [listing](https://www.patrickmini.com/inventory/used-2024-bmw-i7-edrive50-rwd-4d-sedan-wby43ej08rcr10526/)
-  `WBY43EJ08RCR10526`
 
 **Ohio (2)**
-- **$58,495** · 27,920 mi · no shipping · 2024 · Akron, OH · ~325 mi from Chicago
-  _down 4x (-$5,500) · on market 52d · 2 owners · no accidents · ex-lease_
+- **$57,495** · 27,920 mi · no shipping · 2024 · Akron, OH · ~325 mi from Chicago
+  _down 5x (-$6,500) · on market 61d · 2 owners · no accidents · ex-lease_
   Perfect Auto Collection — [listing](https://www.autolist.com/bmw-i7#vin=WBY43EJ01RCP11060)
   `WBY43EJ01RCP11060`
 - **$114,345** · 99 mi · no shipping · 2024 · Cincinnati, OH · ~250 mi from Chicago
-  Cincinnati MINI — [listing](https://minimainline.com/used/BMW/2024-BMW-i7-71fa5108ac180919da5fcb15c9e48644.htm)
+  _on market 34d_
+  The BMW Store — [listing](https://bmwofmiddleburgheights.com/electric-used/BMW/2024-BMW-i7-c798544eac183479bff4540d1627454f.htm)
   `WBY43EJ05RCS67651`
 
 **Indiana (1)**
-- **$1,129,950** · 8,804 mi · no shipping · 2024 · Evansville, IN · ~275 mi from Chicago
-  _cut 2x, now $1,026,499 above first seen · on market 38d · rental · 1-owner · no accidents_
-  D-Patrick Motoplex — [listing](https://mydpatricklebanonford.com/viewdetails/used/wby43ej09rcs02754/2024-bmw-i7-4-door-sedan)
+- **$92,451** · 8,804 mi · no shipping · 2024 · Evansville, IN · ~275 mi from Chicago
+  _down 3x (-$11,000) · on market 47d · rental · 1-owner · no accidents_
+  D-Patrick Motoplex — [listing](https://dpat.com/used/BMW/2024-BMW-i7-ab195275ac1817dfac417dcdbbdf2e4a.htm)
   `WBY43EJ09RCS02754`
 
 **Lowest asking beyond your states (shipping estimated)**
-- **$44,048** · 63,776 mi · + $1,031 shipping = $45,079 · 2024 · Tampa, FL · ~1,000 mi from Chicago
-  _down 4x (-$3,451) · on market 67d · 1-owner · no accidents_
+- **$43,597** · 63,776 mi · + $1,031 shipping = $44,628 · 2024 · Tampa, FL · ~1,000 mi from Chicago
+  _down 5x (-$3,902) · on market 76d · 1-owner · no accidents_
   Carvix of Tampa — [listing](http://details.vast.com/details/cars/ob-48ae10cec45c5264c0c05239af7ac2c3eda678223f9171ac63be6a3107cd3db63b027b96ef83ac88fd6ccb42933d4f3c6bf26f82a637df6dbf6160746a741de2b38f7a4040b3513b5514fc11fe137960df4bc5477281d9f537df4d01d439bfef9b6c3a413a51822a38ce88b4eaa337353248318606d19c86d724c2f90fdff021de5f4389b1cc2c773ae6b28b499c8f0c7b6ad524e9eb26f1797633f545ec82dae17dfe46c2bf13d50b6d06975724cf63/?pl=77&context=1e0d811633d20dd94c351375e543927eda3d8b1a)
   `WBY43EJ02RCR01899`
-- **$45,060** · 44,735 mi · + $1,336 shipping = $46,396 · 2024 · Santa Ana, CA · ~1,725 mi from Chicago
-  _down 3x (-$9,913) · on market 76d · 1-owner · no accidents · ex-lease_
-  Crevier BMW — [listing](https://www.crevierbmw.com/inventory/used-2024-bmw-i7-edrive50-rwd-4d-sedan-wby43ej04rcp85279/)
-  `WBY43EJ04RCP85279`
+- **$45,949** · 33,902 mi · + $1,256 shipping = $47,205 · 2024 · Spokane, WA · ~1,500 mi from Chicago
+  _down 2x (-$11,378) · on market 60d · fleet · 1-owner · no accidents_
+  BMW of Spokane — [listing](https://bmwofmiddleburgheights.com/electric-used/BMW/2024-BMW-i7-6b7e01c5ac1853f68714c455ad5897e5.htm)
+  `WBY43EJ01RCP06764`
 - **$46,499** · 51,682 mi · + $1,344 shipping = $47,843 · 2024 · Inglewood, CA · ~1,750 mi from Chicago
-  _on market 149d_
+  _on market 158d_
   LA City Cars — [listing](http://details.vast.com/details/cars/ob-48ae10cec45c5264c0c05239af7ac2c3eda678223f9171ac63be6a3107cd3db63b027b96ef83ac88fd6ccb42933d4f3c6bf26f82a637df6dbf6160746a741de2c513298e26e3a78906477d0dcd64cecadc7a3170ceafb734c036cfb47e0d2b30463838e39ba39605ba71a4c1ddf3d4781a015077c28df814c6ae254e205e6b8afb7f16011f22412ebedeee38685f0721f74c31246e538ff42db94d2ceb09e6950fb15e40f90d9a2a0fa486f173a58cc4/?pl=90&context=1e0d811633d20dd94c351375e543927eda3d8b1a)
   `WBY43EJ03RCP88528`
-- **$48,000** · 25,145 mi · + $725 shipping = $48,725 · 2024 · Marietta, GA · ~575 mi from Chicago
-  _down 1x (-$500) · on market 38d_
-  Gas Charged Motors — [listing](#1736525617952252854)
-  `WBY43EJ09RCP97864`
-- **$48,455** · 49,564 mi · + $1,380 shipping = $49,835 · 2024 · Mountain View, CA · ~1,850 mi from Chicago
-  _down 6x (-$6,000) · on market 68d · CPO · 1-owner · 1 accident_
+- **$46,748** · 47,882 mi · + $1,344 shipping = $48,092 · 2024 · Inglewood, CA · ~1,750 mi from Chicago
+  _NEW · 1-owner · no accidents · ex-lease_
+  Car Lux — [listing](https://www.carluxlax.com/vehicle-details/2024-bmw-i7-edrive50-sedan-3377894fe8934a27a334f8054879fa3d)
+  `WBY43EJ05RCP95724`
+- **$47,033** · 49,564 mi · + $1,380 shipping = $48,413 · 2024 · Mountain View, CA · ~1,850 mi from Chicago
+  _down 7x (-$7,422) · on market 77d · CPO · 1-owner · 1 accident_
   BMW of Mountain View — [listing](https://www.autonation.com/cars/wby43ej01rcp90746/bmw-i7-2024)
   `WBY43EJ01RCP90746`
 
@@ -702,7 +701,7 @@ _The other half of the decision, beside the i5 eDrive40._
   Bentley Gold Coast — [listing](https://fieldspreownedstaugustine.com/electric-used/BMW/2024-BMW-i7-d8ad3c4bac1825ab02ff5b2e922b2d3a.htm)
   `WBY53EJ04RCP60628`
 - **$53,808** · 44,980 mi · no shipping · 2024 · Des Plaines, IL · ~25 mi from Chicago
-  _NEW · 1-owner · no accidents_
+  _1-owner · no accidents_
   Jidd Motors Mitsubishi — [listing](https://www.volumecars.com/inventory/used-2024-bmw-i7-xdrive60-wby53ej02rcp63267-in-des-plaines-countryside-il)
   `WBY53EJ02RCP63267`
 - **$61,078** · 36,624 mi · no shipping · 2024 · O'Fallon, IL · ~250 mi from Chicago
@@ -722,7 +721,7 @@ _The other half of the decision, beside the i5 eDrive40._
   Bill Jacobs Auto Group — [listing](https://www.billjacobs.com/inventory/certified-used-2024-bmw-i7-xdrive60-awd-4d-sedan-wby53ej03rcp13848/)
   `WBY53EJ03RCP13848`
 - **$66,324** · 38,475 mi · no shipping · 2024 · Schaumburg, IL · ~25 mi from Chicago
-  _NEW · fleet · 1-owner · no accidents_
+  _fleet · 1-owner · no accidents_
   Patrick BMW and MINI — [listing](https://www.patrickmini.com/inventory/used-2024-bmw-i7-xdrive60-awd-4d-sedan-wby53ej0xrcp77434/)
   `WBY53EJ0XRCP77434`
 - **$66,397** · 17,725 mi · no shipping · 2024 · Downers Grove, IL · ~25 mi from Chicago
@@ -756,7 +755,7 @@ _The other half of the decision, beside the i5 eDrive40._
   BMW Cleveland — [listing](https://bmwofmiddleburgheights.com/electric-certified/BMW/2024-BMW-i7-52ff0f48ac184e8ee10f99eb22e6a4a4.htm)
   `WBY53EJ0XRCP93570`
 - **$64,995** · 28,316 mi · no shipping · 2024 · Akron, OH · ~325 mi from Chicago
-  _NEW · 1-owner · no accidents · ex-lease_
+  _1-owner · no accidents · ex-lease_
   Perfect Auto Collection — [listing](https://www.carfax.com/vehicle/WBY53EJ02RCP72292)
   `WBY53EJ02RCP72292`
 - **$65,849** · 25,619 mi · no shipping · 2024 · Solon, OH · ~325 mi from Chicago
@@ -764,7 +763,7 @@ _The other half of the decision, beside the i5 eDrive40._
   BMW Cleveland — [listing](https://bmwofmiddleburgheights.com/electric-certified/BMW/2024-BMW-i7-8377f219ac181183f6af7e15b577f9b2.htm)
   `WBY53EJ06RCP07963`
 - **$68,995** · 16,564 mi · no shipping · 2024 · Akron, OH · ~325 mi from Chicago
-  _NEW · 1-owner · no accidents · ex-lease_
+  _1-owner · no accidents · ex-lease_
   Perfect Auto Collection — [listing](https://www.carfax.com/vehicle/WBY53EJ03RCP93636)
   `WBY53EJ03RCP93636`
 - **$79,000** · 5,712 mi · no shipping · 2025 · Canton, OH · ~325 mi from Chicago
@@ -786,7 +785,6 @@ _The other half of the decision, beside the i5 eDrive40._
   Unlimited Motors Westfield — [listing](https://www.unlimitedmotors.net/details/used-2024-bmw-i7/134102255)
   `WBY53EJ03RCP11663`
 - **$59,590** · 31,078 mi · no shipping · 2024 · Indianapolis, IN · ~175 mi from Chicago
-  _NEW_
   Carvana — [listing](https://www.carvana.com/vehicle/5006575)
   `WBY53EJ09RCP17659`
 - **$84,990** · 11,475 mi · no shipping · 2025 · Indianapolis, IN · ~150 mi from Chicago
@@ -800,7 +798,7 @@ _The other half of the decision, beside the i5 eDrive40._
 
 **Wisconsin (3)**
 - **$62,430** · 35,801 mi · no shipping · 2024 · West Allis, WI · ~75 mi from Chicago
-  _NEW · 1-owner · no accidents_
+  _1-owner · no accidents_
   International MINI — [listing](https://minimainline.com/used/BMW/2024-BMW-i7-7b5155a4ac1809749b03a9b71b08ad84.htm)
   `WBY53EJ06RCR02039`
 - **$72,993** · 13,497 mi · no shipping · 2024 · Glendale, WI · ~100 mi from Chicago
@@ -822,7 +820,7 @@ _The other half of the decision, beside the i5 eDrive40._
   Import Masters — [listing](https://importmastersusa.com/electric-used/BMW/2024-BMW-i7-efe22caaac1809aeabae55ad27803dab.htm)
   `WBY53EJ07RCP58906`
 - **$52,000** · 33,537 mi · + $725 shipping = $52,725 · 2024 · Marietta, GA · ~575 mi from Chicago
-  _NEW · on market 31d_
+  _on market 31d_
   Gas Charged Motors — [listing](#-50858113201408217)
   `WBY53EJ09RCP93706`
 - **$52,007** · 43,940 mi · + $828 shipping = $52,835 · 2024 · Poughkeepsie, NY · ~700 mi from Chicago
@@ -927,15 +925,15 @@ _under 50,000 miles, no reported accidents, no rental or fleet history; ranked b
 
 ### Worth the ship — nationwide
 
+- **$79,450** · BMW i7 · 2026 · 11,877 mi · + $1,344 shipping · Glendale, CA
+  _spicy pick: 31% under typical for a 2026 BMW i7 eDrive50 ($34,624 less, from 15 such cars)_ · _no accidents_
+  [listing](https://www.pacificbmw.com/inventory/used-2026-bmw-i7-edrive50-rwd-4d-sedan-wby43ej07tcw48053/) `WBY43EJ07TCW48053`
+- **$90,219** · BMW i7 · 2026 · 9,273 mi · + $1,004 shipping · Katy, TX
+  _spicy pick: 22% under typical for a 2026 BMW i7 eDrive50 ($24,976 less, from 15 such cars)_ · _1-owner · no accidents_
+  [listing](https://momentumcars.com/used/BMW/2026-BMW-i7-fb5ac96cac1824b54f988717be945480.htm) `WBY43EJ04TCX14123`
 - **$52,992** · BMW i5 · 2026 · 13,423 mi · + $1,362 shipping · Elk Grove, CA
   _spicy pick: 21% under typical for a 2026 BMW i5 xDrive40 ($13,511 less, from 12 such cars)_ · _no accidents_
   [listing](https://bmw.niello.com/electric-used/BMW/2026-BMW-i5-xDrive40-88a98e5cac185ca9e7e2cb7f884af397.htm) `WBY33HG0XTCV98768`
-- **$49,000** · BMW i7 · 2024 · 31,996 mi · + $725 shipping · Marietta, GA
-  _spicy pick: 19% under typical for a 2024 BMW i7 xDrive60 ($12,872 less, from 46 such cars)_
-  [listing](https://www.autolist.com/bmw-i7#vin=WBY53EJ06RCP69573) `WBY53EJ06RCP69573`
-- **$48,000** · BMW i7 · 2024 · 25,145 mi · + $725 shipping · Marietta, GA
-  _spicy pick: 17% under typical for a 2024 BMW i7 eDrive50 ($10,662 less, from 28 such cars)_
-  [listing](#1736525617952252854) `WBY43EJ09RCP97864`
 - **$46,500** · BMW i5 · 2025 · 7,159 mi · + $725 shipping · Marietta, GA
   _spicy pick: 17% under typical for a 2025 BMW i5 xDrive40 ($8,922 less, from 16 such cars)_
   [listing](https://www.autolist.com/bmw-i5#vin=WBY13HG09SCS35108) `WBY13HG09SCS35108`
@@ -944,25 +942,25 @@ _under 50,000 miles, no reported accidents, no rental or fleet history; ranked b
 
 _By asking price, with a shipping estimate per car, on a slower cadence: the 20 lowest asking in IL/OH/IN/WI/MI/IA/MO/KY and the 20 lowest asking nationwide per TRIM queried — a model with two trims on the watchlist is the union of two such queries, which is why these counts run past 20. Every car is on the dashboard._
 
-- **BMW iX** — 138 cars · 46 drivable · lowest asking $27,124 (Pacoima, CA) + $1,344 shipping · drivable from $33,017 (Fort Wayne, IN) · median asking $47,445 _(every 3 days · as of 2026-12-20, 1 day ago)_
-- **BMW i4** — 116 cars · 20 drivable · lowest asking $26,790 (Mountain Lakes, NJ) + $808 shipping · drivable from $31,405 (Bloomington, IL) · median asking $39,507 _(every 3 days · as of 2026-12-20, 1 day ago)_
-- **Hyundai Ioniq 9** — 87 cars · 25 drivable · lowest asking $38,597 (Miramar, FL) + $1,124 shipping · drivable from $44,346 (Highland Park, IL) · median asking $64,874 _(every 3 days · as of 2026-12-20, 1 day ago)_
-- **Kia EV9** — 55 cars · 14 drivable · lowest asking $24,456 (Lubbock, TX) + $1,018 shipping · drivable from $28,270 (Dayton, OH) · median asking $39,998 _(every 3 days)_
-- **Audi A6 e-tron** — 34 cars · 3 drivable · lowest asking $37,739 (Newark, DE) + $787 shipping · drivable from $43,965 (Hoffman Estates, IL) · median asking $43,300 _(every 3 days · as of 2026-12-19, 2 days ago)_
-- **Lucid Air** — 120 cars · 17 drivable · lowest asking $30,080 (Norco, CA) + $1,327 shipping · drivable from $33,901 (Naperville, IL) · median asking $38,998 _(every 3 days · as of 2026-12-20, 1 day ago)_
-- **Chevrolet Equinox EV** — 59 cars · 17 drivable · lowest asking $14,874 (Culver City, CA) + $1,344 shipping · drivable from $19,298 (Columbus, OH) · median asking $20,398 _(every 3 days)_
-- **Ford Mustang Mach-E** — 75 cars · 26 drivable · lowest asking $21,888 (Miami, FL) + $1,137 shipping · drivable from $23,372 (Palatine, IL) · median asking $30,569 _(every 3 days)_
-- **Nissan Ariya** — 53 cars · 17 drivable · lowest asking $15,200 (Plano, TX) + $911 shipping · drivable from $19,304 (Defiance, OH) · median asking $20,843 _(every 3 days · as of 2026-12-19, 2 days ago)_
-- **Mercedes-Benz EQB** — 52 cars · 11 drivable · lowest asking $21,120 (Encino, CA) + $1,344 shipping · drivable from $26,147 (Cleveland, OH) · median asking $29,280 _(every 3 days)_
-- **Porsche Taycan** — 57 cars · 15 drivable · lowest asking $51,700 (Indianapolis, IN) · drivable from $51,700 (Indianapolis, IN) · median asking $85,734 _(every 3 days · as of 2026-12-20, 1 day ago)_
-- **Volkswagen ID.4** — 55 cars · 14 drivable · lowest asking $16,175 (Davie, FL) + $1,124 shipping · drivable from $18,433 (West Chester, OH) · median asking $20,335 _(every 3 days · as of 2026-12-20, 1 day ago)_
-- **Cadillac Lyriq** — 72 cars · 30 drivable · lowest asking $21,995 (Detroit, MI) + $354 shipping · drivable from $26,375 (El Paso, IL) · median asking $35,998 _(every 3 days)_
-- **Dodge Charger Daytona** — 70 cars · 16 drivable · lowest asking $27,524 (Springfield, VT) + $890 shipping · drivable from $30,266 (Columbus, OH) · median asking $33,604 _(every 3 days · as of 2026-12-20, 1 day ago)_
-- **Rivian R1S** — 94 cars · 30 drivable · lowest asking $45,999 (Columbia, KY) + $496 shipping · drivable from $57,977 (Downers Grove, IL) · median asking $64,417 _(every 3 days)_
-- **Toyota bZ4X** — 56 cars · 15 drivable · lowest asking $16,580 (Norco, CA) + $1,327 shipping · drivable from $19,398 (Columbus, OH) · median asking $22,896 _(every 3 days)_
-- **Honda Prologue** — 93 cars · 43 drivable · lowest asking $16,999 (Woodbridge, VA) + $746 shipping · drivable from $17,072 (Fort Wayne, IN) · median asking $25,000 _(every 3 days · as of 2026-12-19, 2 days ago)_
-- **Acura ZDX** — 71 cars · 20 drivable · lowest asking $24,720 (Alvin, TX) + $1,004 shipping · drivable from $26,898 (Columbus, OH) · median asking $30,600 _(every 3 days)_
-- **Lexus RZ** — 56 cars · 13 drivable · lowest asking $22,999 (Raleigh, NC) + $787 shipping · drivable from $29,372 (Palos Hills, IL) · median asking $34,113 _(every 3 days · as of 2026-12-20, 1 day ago)_
+- **BMW iX** — 138 cars · 46 drivable · lowest asking $27,124 (Pacoima, CA) + $1,344 shipping · drivable from $33,017 (Fort Wayne, IN) · median asking $47,445 _(every 3 days · as of 2026-12-20, 2 days ago)_
+- **BMW i4** — 116 cars · 20 drivable · lowest asking $26,790 (Mountain Lakes, NJ) + $808 shipping · drivable from $31,405 (Bloomington, IL) · median asking $39,507 _(every 3 days · as of 2026-12-20, 2 days ago)_
+- **Hyundai Ioniq 9** — 87 cars · 25 drivable · lowest asking $38,597 (Miramar, FL) + $1,124 shipping · drivable from $44,346 (Highland Park, IL) · median asking $64,874 _(every 3 days · as of 2026-12-20, 2 days ago)_
+- **Kia EV9** — 55 cars · 14 drivable · lowest asking $24,456 (Lubbock, TX) + $1,018 shipping · drivable from $28,270 (Dayton, OH) · median asking $39,998 _(every 3 days · as of 2026-12-21, 1 day ago)_
+- **Audi A6 e-tron** — 58 cars · 6 drivable · lowest asking $37,739 (Newark, DE) + $787 shipping · drivable from $43,965 (Hoffman Estates, IL) · median asking $73,919 _(every 3 days)_
+- **Lucid Air** — 120 cars · 17 drivable · lowest asking $30,080 (Norco, CA) + $1,327 shipping · drivable from $33,901 (Naperville, IL) · median asking $38,998 _(every 3 days · as of 2026-12-20, 2 days ago)_
+- **Chevrolet Equinox EV** — 38 cars · 15 drivable · lowest asking $14,874 (Culver City, CA) + $1,344 shipping · drivable from $19,298 (Columbus, OH) · median asking $19,561 _(every 3 days)_
+- **Ford Mustang Mach-E** — 75 cars · 26 drivable · lowest asking $21,888 (Miami, FL) + $1,137 shipping · drivable from $23,372 (Palatine, IL) · median asking $30,569 _(every 3 days · as of 2026-12-21, 1 day ago)_
+- **Nissan Ariya** — 92 cars · 28 drivable · lowest asking $14,997 (Jacksonville, FL) + $965 shipping · drivable from $19,111 (Skokie, IL) · median asking $23,001 _(every 3 days)_
+- **Mercedes-Benz EQB** — 52 cars · 11 drivable · lowest asking $21,120 (Encino, CA) + $1,344 shipping · drivable from $26,147 (Cleveland, OH) · median asking $29,280 _(every 3 days · as of 2026-12-21, 1 day ago)_
+- **Porsche Taycan** — 55 cars · 16 drivable · lowest asking $51,962 (Fishers, IN) · drivable from $51,962 (Fishers, IN) · median asking $80,734 _(every 3 days)_
+- **Volkswagen ID.4** — 55 cars · 10 drivable · lowest asking $16,175 (Davie, FL) + $1,124 shipping · drivable from $18,433 (West Chester, OH) · median asking $20,298 _(every 3 days)_
+- **Cadillac Lyriq** — 72 cars · 30 drivable · lowest asking $21,995 (Detroit, MI) + $354 shipping · drivable from $26,375 (El Paso, IL) · median asking $35,998 _(every 3 days · as of 2026-12-21, 1 day ago)_
+- **Dodge Charger Daytona** — 70 cars · 16 drivable · lowest asking $27,524 (Springfield, VT) + $890 shipping · drivable from $30,266 (Columbus, OH) · median asking $33,604 _(every 3 days · as of 2026-12-20, 2 days ago)_
+- **Rivian R1S** — 94 cars · 30 drivable · lowest asking $45,999 (Columbia, KY) + $496 shipping · drivable from $57,977 (Downers Grove, IL) · median asking $64,417 _(every 3 days · as of 2026-12-21, 1 day ago)_
+- **Toyota bZ4X** — 94 cars · 29 drivable · lowest asking $16,580 (Norco, CA) + $1,327 shipping · drivable from $19,398 (Columbus, OH) · median asking $30,211 _(every 3 days)_
+- **Honda Prologue** — 74 cars · 18 drivable · lowest asking $14,999 (Mahwah, NJ) + $828 shipping · drivable from $17,072 (Fort Wayne, IN) · median asking $25,083 _(every 3 days)_
+- **Acura ZDX** — 71 cars · 20 drivable · lowest asking $24,720 (Alvin, TX) + $1,004 shipping · drivable from $26,898 (Columbus, OH) · median asking $30,600 _(every 3 days · as of 2026-12-21, 1 day ago)_
+- **Lexus RZ** — 63 cars · 14 drivable · lowest asking $22,999 (Raleigh, NC) + $787 shipping · drivable from $29,372 (Palos Hills, IL) · median asking $38,679 _(every 3 days)_
 
 ---
-_21598 vehicle histories across 117 days · 35 API calls today._
+_21776 vehicle histories across 118 days · 35 API calls today._

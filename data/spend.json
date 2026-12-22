@@ -1633,5 +1633,24 @@
   "silent_targets": [],
   "targets_due": 9,
   "unrun": 0
+ },
+ "2026-12-22": {
+  "actual": 35,
+  "banked": 1,
+  "empty_targets": [],
+  "exhausted": 3,
+  "failed": 0,
+  "filtered_targets": [],
+  "off_plan": {
+   "chevrolet-equinox-ev": [
+    3,
+    2
+   ]
+  },
+  "planned": 36,
+  "runs": 1,
+  "silent_targets": [],
+  "targets_due": 9,
+  "unrun": 0
  }
 }
