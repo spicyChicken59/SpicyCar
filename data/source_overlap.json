@@ -5512,5 +5512,61 @@
    2,
    17
   ]
+ },
+ "2026-12-23": {
+  "bmw-i4-m50": [
+   20,
+   39,
+   4,
+   16
+  ],
+  "bmw-ix-xdrive": [
+   20,
+   40,
+   3,
+   17
+  ],
+  "chevrolet-equinox-ev": [
+   20,
+   39,
+   1,
+   19
+  ],
+  "dodge-charger-daytona": [
+   20,
+   37,
+   8,
+   12
+  ],
+  "honda-prologue": [
+   20,
+   39,
+   3,
+   17
+  ],
+  "hyundai-ioniq9": [
+   20,
+   39,
+   2,
+   18
+  ],
+  "lucid-air-grand-touring": [
+   2,
+   7,
+   2,
+   0
+  ],
+  "porsche-taycan": [
+   20,
+   40,
+   6,
+   14
+  ],
+  "volkswagen-id4": [
+   19,
+   39,
+   1,
+   18
+  ]
  }
 }
