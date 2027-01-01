@@ -6010,5 +6010,55 @@
    4,
    16
   ]
+ },
+ "2027-01-01": {
+  "bmw-i4-edrive40": [
+   17,
+   40,
+   1,
+   16
+  ],
+  "bmw-ix-m": [
+   14,
+   37,
+   7,
+   7
+  ],
+  "dodge-charger-daytona": [
+   11,
+   29,
+   10,
+   1
+  ],
+  "hyundai-ioniq9": [
+   20,
+   40,
+   1,
+   19
+  ],
+  "lucid-air-grand-touring": [
+   0,
+   5,
+   0,
+   0
+  ],
+  "porsche-taycan": [
+   20,
+   40,
+   6,
+   14
+  ],
+  "toyota-bz4x": [
+   20,
+   40,
+   5,
+   15
+  ],
+  "volkswagen-id4": [
+   20,
+   40,
+   4,
+   16
+  ]
  }
 }
